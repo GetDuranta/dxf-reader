@@ -1,7 +1,7 @@
 {"maxDeviation":0.01,"metersPerUnit":0.001,"layers":[{"name":"0","color":{"aci":7},"hidden":false},{"name":"Defpoints","color":{"aci":7},"hidden":false}],"skipped":{},"shapes":[
 {"entity":"INSERT","layer":"0","color":{"aci":7},"kind":"insert","block":"BL1","at":[0.0,0.0,0.0]},
 {"entity":"INSERT","layer":"0","color":{"aci":7},"kind":"insert","block":"block1","at":[0.0,0.0,0.0]},
-{"entity":"MTEXT","layer":"0","color":{"aci":7},"kind":"text","text":"asasas\t","at":[2613.923666740302,5529.317690774798,0.0]},
+{"entity":"MTEXT","layer":"0","color":{"aci":7},"kind":"text","text":"asasas\t","at":[2613.923666740302,5529.317690774798,0.0],"height":200.0,"rotation":0.0,"halign":"left","valign":"top"},
 {"entity":"LINE","layer":"0","color":{"aci":7},"kind":"path","points":[[2387.640445100144,5110.360486708116,0.0],[3680.292457489297,5114.819000570104,0.0]],"closed":false},
-{"entity":"ATTRIB","layer":"0","color":{"aci":7},"kind":"text","text":"TESTTEST","at":[3172.145385426004,5382.329832272604,0.0]}
+{"entity":"ATTRIB","layer":"0","color":{"aci":7},"kind":"text","text":"TESTTEST","at":[3172.145385426004,5382.329832272604,0.0],"height":2.5,"rotation":0.0,"halign":"left","valign":"baseline"}
 ]}

@@ -1,6 +1,6 @@
 {
   "name": "@duranta-public/dxf-reader",
-  "version": "0.2.1",
+  "version": "0.3.0",
   "description": "Reads DXF drawings into world-space shapes",
   "license": "BSD-1-Clause",
   "type": "module",
