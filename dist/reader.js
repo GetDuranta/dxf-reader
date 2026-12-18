@@ -499,8 +499,9 @@ function layer(record) {
     };
 }
 export function readDxf(data, maxDeviation) {
+    const deviation = (metersPerUnit) => typeof maxDeviation === "number" ? maxDeviation : maxDeviation(metersPerUnit);
     const reader = {
-        maxDeviation,
+        maxDeviation: deviation(undefined),
         layers: new Map(),
         blocks: new Map(),
         expanding: new Set(),
@@ -535,8 +536,10 @@ export function readDxf(data, maxDeviation) {
         if (record.type === "SECTION") {
             section = tagText(record, 2);
             const variable = record.values.indexOf("$INSUNITS");
-            if (section === "HEADER" && variable >= 0)
+            if (section === "HEADER" && variable >= 0) {
                 units = Number(record.values[variable + 1]);
+                reader.maxDeviation = deviation(INSUNITS_METERS[units - 1]);
+            }
         }
         else if (record.type === "ENDSEC") {
             section = "";

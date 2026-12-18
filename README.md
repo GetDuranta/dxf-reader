@@ -22,7 +22,12 @@ const model = readDxf(new Uint8Array(await file.arrayBuffer()), 0.01);
 - `skipped`: a count per entity type the reader cannot draw.
 
 Curves are flattened so that no point is further than `maxDeviation` from the true curve, in drawing
-units. There is no default.
+units. There is no default. Pass a function to state it in metres: it gets the drawing's
+`metersPerUnit`, or `undefined` when the drawing does not say.
+
+```ts
+readDxf(data, (metersPerUnit) => 0.01 / (metersPerUnit ?? 1));
+```
 
 Not read: DWG, ACIS solids, MLEADER and proxy objects. There are no size limits, so a corrupted
 coordinate or a huge block array can exhaust memory.

@@ -125,8 +125,16 @@ function* binaryTags(data: Uint8Array, decoder: TextDecoder): Generator<DxfTag> 
   }
 }
 
+function textDecoder(encoding: string): TextDecoder {
+  try {
+    return new TextDecoder(encoding);
+  } catch {
+    return new TextDecoder();
+  }
+}
+
 function tagSource(data: Uint8Array, encoding: string): () => Generator<DxfTag> {
-  const decoder = new TextDecoder(encoding);
+  const decoder = textDecoder(encoding);
   if (BINARY_SENTINEL.every((byte, i) => data[i] === byte)) {
     return () => binaryTags(data, decoder);
   }

@@ -109,8 +109,16 @@ function* binaryTags(data, decoder) {
         }
     }
 }
+function textDecoder(encoding) {
+    try {
+        return new TextDecoder(encoding);
+    }
+    catch {
+        return new TextDecoder();
+    }
+}
 function tagSource(data, encoding) {
-    const decoder = new TextDecoder(encoding);
+    const decoder = textDecoder(encoding);
     if (BINARY_SENTINEL.every((byte, i) => data[i] === byte)) {
         return () => binaryTags(data, decoder);
     }

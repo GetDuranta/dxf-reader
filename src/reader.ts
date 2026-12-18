@@ -50,6 +50,8 @@ type DxfGeometry =
 
 export type DxfShape = DxfStyle & DxfGeometry & { entity: string };
 
+export type DxfDeviation = number | ((metersPerUnit: number | undefined) => number);
+
 export interface DxfModel {
   metersPerUnit?: number;
   layers: DxfLayer[];
@@ -641,9 +643,11 @@ function layer(record: DxfRecord): DxfLayer {
   };
 }
 
-export function readDxf(data: Uint8Array, maxDeviation: number): DxfModel {
+export function readDxf(data: Uint8Array, maxDeviation: DxfDeviation): DxfModel {
+  const deviation = (metersPerUnit: number | undefined) =>
+    typeof maxDeviation === "number" ? maxDeviation : maxDeviation(metersPerUnit);
   const reader: Reader = {
-    maxDeviation,
+    maxDeviation: deviation(undefined),
     layers: new Map(),
     blocks: new Map(),
     expanding: new Set(),
@@ -674,7 +678,10 @@ export function readDxf(data: Uint8Array, maxDeviation: number): DxfModel {
     if (record.type === "SECTION") {
       section = tagText(record, 2);
       const variable = record.values.indexOf("$INSUNITS");
-      if (section === "HEADER" && variable >= 0) units = Number(record.values[variable + 1]);
+      if (section === "HEADER" && variable >= 0) {
+        units = Number(record.values[variable + 1]);
+        reader.maxDeviation = deviation(INSUNITS_METERS[units - 1]);
+      }
     } else if (record.type === "ENDSEC") {
       section = "";
     } else if (section === "TABLES" && record.type === "LAYER") {

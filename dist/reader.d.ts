@@ -34,11 +34,12 @@ type DxfGeometry = {
 export type DxfShape = DxfStyle & DxfGeometry & {
     entity: string;
 };
+export type DxfDeviation = number | ((metersPerUnit: number | undefined) => number);
 export interface DxfModel {
     metersPerUnit?: number;
     layers: DxfLayer[];
     shapes: DxfShape[];
     skipped: Record<string, number>;
 }
-export declare function readDxf(data: Uint8Array, maxDeviation: number): DxfModel;
+export declare function readDxf(data: Uint8Array, maxDeviation: DxfDeviation): DxfModel;
 export {};

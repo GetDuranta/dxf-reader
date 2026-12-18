@@ -109,6 +109,20 @@ describe("readDxf", () => {
     ]);
   });
 
+  it("takes the allowed deviation in metres when given a function", () => {
+    const millimetres: Tags[] = [
+      ["0", "SECTION", "2", "HEADER", "9", "$INSUNITS", "70", 4, "0", "ENDSEC"],
+      ENTITIES,
+      ["0", "CIRCLE", "10", 0, "20", 0, "40", 1000],
+      END,
+    ];
+    const data = new TextEncoder().encode(millimetres.flat().join("\n"));
+    const inMetres = readDxf(data, (metersPerUnit) => 0.01 / (metersPerUnit ?? 1));
+    expect(inMetres.metersPerUnit).toBe(0.001);
+    expect(pathPoints(inMetres.shapes[0])).toEqual(pathPoints(readDxf(data, 10).shapes[0]));
+    expect(pathPoints(inMetres.shapes[0])).not.toEqual(pathPoints(readDxf(data, 0.01).shapes[0]));
+  });
+
   it("follows the extrusion direction", () => {
     const { shapes } = read(
       ENTITIES,
