@@ -1,0 +1,3 @@
+{"maxDeviation":0.01,"metersPerUnit":0.001,"layers":[{"name":"0","color":{"rgb":16777215},"hidden":false},{"name":"ART","color":{"rgb":8421504},"hidden":false},{"name":"PUERTAS","color":{"rgb":65280},"hidden":false},{"name":"LETRERO","color":{"rgb":16777215},"hidden":false},{"name":"Defpoints","color":{"rgb":16777215},"hidden":false},{"name":"1","color":{"rgb":16777215},"hidden":false},{"name":"PTAN","color":{"rgb":16777215},"hidden":false},{"name":"View Port","color":{"rgb":16777215},"hidden":false},{"name":"blok","color":{"rgb":65280},"hidden":false}],"skipped":{"DIMENSION":1},"shapes":[
+
+]}

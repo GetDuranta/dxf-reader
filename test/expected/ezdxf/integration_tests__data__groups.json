@@ -1,0 +1,15 @@
+{"maxDeviation":0.01,"metersPerUnit":1.0,"layers":[{"name":"0","color":{"aci":7},"hidden":false},{"name":"Defpoints","color":{"aci":7},"hidden":false}],"skipped":{},"shapes":[
+{"entity":"LINE","layer":"0","color":{"aci":7},"kind":"path","points":[[146.023008603082,233.076158940397,0.0],[119.961750324936,210.948675496689,0.0]],"closed":false},
+{"entity":"LINE","layer":"0","color":{"aci":7},"kind":"path","points":[[121.191054960698,233.567880794702,0.0],[140.614068205731,209.227649006622,0.0]],"closed":false},
+{"entity":"LINE","layer":"0","color":{"aci":7},"kind":"path","points":[[115.536253636194,205.539735099338,0.0],[151.677809927585,218.078642384106,0.0]],"closed":false},
+{"entity":"LINE","layer":"0","color":{"aci":7},"kind":"path","points":[[119.715889397784,220.045529801324,0.0],[137.417876152751,197.426324503311,0.0]],"closed":false},
+{"entity":"LINE","layer":"0","color":{"aci":7},"kind":"path","points":[[144.056121185863,223.241721854305,0.0],[151.923670854737,191.033940397351,0.0]],"closed":false},
+{"entity":"LINE","layer":"0","color":{"aci":7},"kind":"path","points":[[307.06191588785,220.783112582781,0.0],[286.655458934208,208.244205298013,0.0]],"closed":false},
+{"entity":"LINE","layer":"0","color":{"aci":7},"kind":"path","points":[[286.655458934208,208.244205298013,0.0],[302.882280126261,184.641556291391,0.0]],"closed":false},
+{"entity":"LINE","layer":"0","color":{"aci":7},"kind":"path","points":[[298.702644364671,202.343543046358,0.0],[309.766386086525,216.603476821192,0.0]],"closed":false},
+{"entity":"LINE","layer":"0","color":{"aci":7},"kind":"path","points":[[291.326816550102,223.733443708609,0.0],[310.25810794083,195.21357615894,0.0]],"closed":false},
+{"entity":"LINE","layer":"0","color":{"aci":7},"kind":"path","points":[[283.213405954075,187.346026490066,0.0],[314.437743702419,206.769039735099,0.0]],"closed":false},
+{"entity":"LINE","layer":"0","color":{"aci":7},"kind":"path","points":[[278.542048338181,211.440397350993,0.0],[298.210922510367,178.24917218543,0.0]],"closed":false},
+{"entity":"LINE","layer":"0","color":{"aci":7},"kind":"path","points":[[317.879796682552,213.407284768212,0.0],[272.887247013678,191.525662251656,0.0]],"closed":false},
+{"entity":"LINE","layer":"0","color":{"aci":7},"kind":"path","points":[[288.130624497122,175.298841059603,0.0],[286.655458934208,221.520695364238,0.0]],"closed":false}
+]}

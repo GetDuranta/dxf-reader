@@ -1,0 +1,4 @@
+{"maxDeviation":0.01,"metersPerUnit":1.0,"layers":[{"name":"0","color":{"aci":7},"hidden":false},{"name":"Defpoints","color":{"aci":7},"hidden":false},{"name":"Слой","color":{"aci":7},"hidden":false}],"skipped":{},"shapes":[
+{"entity":"TEXT","layer":"Слой","color":{"aci":7},"kind":"text","text":"Привет","at":[0.0,0.0,0.0]},
+{"entity":"MTEXT","layer":"Слой","color":{"aci":7},"kind":"text","text":"Мир","at":[0.0,0.0,0.0]}
+]}

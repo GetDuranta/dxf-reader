@@ -1,0 +1,6 @@
+{"maxDeviation":0.01,"metersPerUnit":1.0,"layers":[{"name":"0","color":{"aci":7},"hidden":false},{"name":"Defpoints","color":{"aci":7},"hidden":false}],"skipped":{},"shapes":[
+{"entity":"LWPOLYLINE","layer":"0","color":{"aci":7},"kind":"path","points":[[93.0,230.0,0.0],[337.0,230.0,0.0],[337.0,40.0,0.0],[93.0,40.0,0.0]],"closed":true},
+{"entity":"LWPOLYLINE","layer":"0","color":{"aci":7},"kind":"path","points":[[210.0,209.0,0.0],[316.0,209.0,0.0],[316.0,58.0,0.0],[210.0,58.0,0.0]],"closed":true},
+{"entity":"MTEXT","layer":"0","color":{"aci":7},"kind":"text","text":"TEXT TEXT TEXT TEXT TEXT TEXT TEXT TEXT","at":[111.0,160.0,0.0]},
+{"entity":"HATCH","layer":"0","color":{"aci":6},"kind":"area","loops":3,"pieces":[{"points":[[337.0,230.0,0.0],[93.0,230.0,0.0],[93.0,40.0,0.0],[337.0,40.0,0.0],[337.0,230.0,0.0]]},{"points":[[210.0,209.0,0.0],[316.0,209.0,0.0],[316.0,58.0,0.0],[210.0,58.0,0.0],[210.0,209.0,0.0]]},{"points":[[109.25,127.9166666666667,0.0],[192.683,127.9166666666667,0.0],[192.683,161.75,0.0],[109.25,161.75,0.0],[109.25,127.9166666666667,0.0]]}]}
+]}

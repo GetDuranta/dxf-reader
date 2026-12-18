@@ -1,0 +1,4 @@
+{"maxDeviation":0.01,"metersPerUnit":0.001,"layers":[{"name":"0","color":{"rgb":0},"hidden":false},{"name":"Defpoints","color":{"aci":7},"hidden":false}],"skipped":{},"shapes":[
+{"entity":"INSERT","layer":"0","color":{"rgb":0},"kind":"insert","block":"testblock","at":[10.0,10.0,0.0]},
+{"entity":"LWPOLYLINE","layer":"0","color":{"rgb":0},"kind":"path","points":[[30.0,40.0,0.0],[50.0,40.0,0.0],[50.0,70.0,0.0]],"closed":true}
+]}

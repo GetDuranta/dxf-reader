@@ -1,0 +1,4 @@
+{"maxDeviation":0.01,"metersPerUnit":0.001,"layers":[{"name":"0","color":{"aci":7},"hidden":false},{"name":"Layer 03","color":{"rgb":255},"hidden":false},{"name":"Layer 01","color":{"rgb":16711680},"hidden":false},{"name":"Defpoints","color":{"aci":7},"hidden":false}],"skipped":{},"shapes":[
+{"entity":"CIRCLE","layer":"Layer 03","color":{"aci":5},"kind":"path","pieces":[{"arc":[[5.0,5.0,0.0],[5.0,0.0,0.0],[0.0,5.0,0.0],0.0,6.283185307179586]}],"closed":true},
+{"entity":"POLYLINE","layer":"Layer 01","color":{"aci":1},"kind":"path","points":[[0.0,0.0,0.0],[10.0,0.0,0.0],[10.0,10.0,0.0],[0.0,10.0,0.0]],"closed":true}
+]}

@@ -1,0 +1,5 @@
+{"maxDeviation":0.01,"metersPerUnit":null,"layers":[{"name":"0","color":{"aci":7},"hidden":false},{"name":"Defpoints","color":{"aci":7},"hidden":false}],"skipped":{},"shapes":[
+{"entity":"LINE","layer":"0","color":{"aci":7},"kind":"path","points":[[335.7175512218761,383.1616235910567,0.0],[533.2468418052385,304.2703520470918,0.0]],"closed":false},
+{"entity":"LINE","layer":"0","color":{"aci":7},"kind":"path","points":[[533.2468418052385,304.2703520470918,0.0],[595.8780802828901,439.7706275997033,0.0]],"closed":false},
+{"entity":"LINE","layer":"0","color":{"aci":7},"kind":"path","points":[[595.8780802828901,439.7706275997033,0.0],[338.7286684563786,436.15728691830026,0.0]],"closed":false}
+]}

@@ -1,0 +1,3 @@
+{"maxDeviation":0.01,"metersPerUnit":1.0,"layers":[{"name":"0","color":{"aci":7},"hidden":false},{"name":"Defpoints","color":{"aci":7},"hidden":false}],"skipped":{},"shapes":[
+{"entity":"LINE","layer":"0","color":{"aci":7},"kind":"path","points":[[0.0,0.0,0.0],[1.0,1.0,0.0]],"closed":false}
+]}

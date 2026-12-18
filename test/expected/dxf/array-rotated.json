@@ -1,0 +1,15 @@
+{"maxDeviation":0.01,"metersPerUnit":0.0254,"layers":[{"name":"0","color":{"aci":7},"hidden":false},{"name":"PROFILEEDGES","color":{"aci":7},"hidden":false},{"name":"SECTIONCUTEDGES","color":{"aci":7},"hidden":false},{"name":"Defpoints","color":{"aci":7},"hidden":false}],"skipped":{},"shapes":[
+{"entity":"INSERT","layer":"0","color":{"aci":7},"kind":"insert","block":"BLOCK_3","at":[-1.5,-3.5,0.0]},
+{"entity":"INSERT","layer":"0","color":{"aci":7},"kind":"insert","block":"1-4_HOLE","at":[3.5,2.5,0.0]},
+{"entity":"CIRCLE","layer":"0","color":{"aci":7},"kind":"path","pieces":[{"arc":[[3.5,2.5,0.0],[-0.19499999999999998,0.0,0.0],[0.0,0.19499999999999998,0.0],0.0,6.283185307179586]}],"closed":true},
+{"entity":"INSERT","layer":"0","color":{"aci":7},"kind":"insert","block":"1-4_HOLE","at":[3.25,2.9330127018922196,0.0]},
+{"entity":"CIRCLE","layer":"0","color":{"aci":7},"kind":"path","pieces":[{"arc":[[3.25,2.9330127018922196,0.0],[-0.19499999999999998,0.0,0.0],[0.0,0.19499999999999998,0.0],0.0,6.283185307179586]}],"closed":true},
+{"entity":"INSERT","layer":"0","color":{"aci":7},"kind":"insert","block":"1-4_HOLE","at":[4.366025403784438,3.0,0.0]},
+{"entity":"CIRCLE","layer":"0","color":{"aci":7},"kind":"path","pieces":[{"arc":[[4.366025403784438,3.0,0.0],[-0.19499999999999998,0.0,0.0],[0.0,0.19499999999999998,0.0],0.0,6.283185307179586]}],"closed":true},
+{"entity":"INSERT","layer":"0","color":{"aci":7},"kind":"insert","block":"1-4_HOLE","at":[4.116025403784438,3.4330127018922196,0.0]},
+{"entity":"CIRCLE","layer":"0","color":{"aci":7},"kind":"path","pieces":[{"arc":[[4.116025403784438,3.4330127018922196,0.0],[-0.19499999999999998,0.0,0.0],[0.0,0.19499999999999998,0.0],0.0,6.283185307179586]}],"closed":true},
+{"entity":"INSERT","layer":"0","color":{"aci":7},"kind":"insert","block":"1-4_HOLE","at":[5.232050807568878,3.5,0.0]},
+{"entity":"CIRCLE","layer":"0","color":{"aci":7},"kind":"path","pieces":[{"arc":[[5.232050807568878,3.5,0.0],[-0.19499999999999998,0.0,0.0],[0.0,0.19499999999999998,0.0],0.0,6.283185307179586]}],"closed":true},
+{"entity":"INSERT","layer":"0","color":{"aci":7},"kind":"insert","block":"1-4_HOLE","at":[4.982050807568878,3.9330127018922187,0.0]},
+{"entity":"CIRCLE","layer":"0","color":{"aci":7},"kind":"path","pieces":[{"arc":[[4.982050807568878,3.9330127018922187,0.0],[-0.19499999999999998,0.0,0.0],[0.0,0.19499999999999998,0.0],0.0,6.283185307179586]}],"closed":true}
+]}

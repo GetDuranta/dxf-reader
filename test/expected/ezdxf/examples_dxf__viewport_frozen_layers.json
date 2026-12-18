@@ -1,0 +1,6 @@
+{"maxDeviation":0.01,"metersPerUnit":1.0,"layers":[{"name":"0","color":{"aci":7},"hidden":false},{"name":"Layer1","color":{"aci":1},"hidden":false},{"name":"Layer2","color":{"aci":3},"hidden":false},{"name":"Layer3","color":{"aci":5},"hidden":true},{"name":"Defpoints","color":{"aci":7},"hidden":false}],"skipped":{},"shapes":[
+{"entity":"TEXT","layer":"Layer3","color":{"aci":5},"kind":"text","text":"Layer 3","at":[20.010380647036,346.786095059451,0.0]},
+{"entity":"TEXT","layer":"Layer2","color":{"aci":3},"kind":"text","text":"Layer 2","at":[20.010380647036,217.94943464374,0.0]},
+{"entity":"TEXT","layer":"Layer1","color":{"aci":1},"kind":"text","text":"Layer 1","at":[20.010380647036,79.45002469685,0.0]},
+{"entity":"TEXT","layer":"0","color":{"aci":7},"kind":"text","text":"Layer 3 is frozen","at":[223.364080772368,354.654427867682,0.0]}
+]}

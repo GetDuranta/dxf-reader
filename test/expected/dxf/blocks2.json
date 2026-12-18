@@ -1,0 +1,19 @@
+{"maxDeviation":0.01,"metersPerUnit":null,"layers":[{"name":"0","color":{"aci":255},"hidden":false},{"name":"Defpoints","color":{"aci":255},"hidden":false},{"name":"boxes","color":{"aci":255},"hidden":false},{"name":"entities","color":{"aci":255},"hidden":false}],"skipped":{},"shapes":[
+{"entity":"LWPOLYLINE","layer":"boxes","color":{"aci":255},"kind":"path","points":[[165.0,15.0,0.0],[285.0,15.0,0.0],[285.0,155.0,0.0],[165.0,155.0,0.0]],"closed":true},
+{"entity":"LINE","layer":"boxes","color":{"aci":255},"kind":"path","points":[[165.0,135.0,0.0],[285.0,135.0,0.0]],"closed":false},
+{"entity":"MTEXT","layer":"boxes","color":{"aci":255},"kind":"text","text":"block insert","at":[170.0,150.0,0.0]},
+{"entity":"INSERT","layer":"entities","color":{"aci":255},"kind":"insert","block":"block_insert","at":[175.0,25.0,0.0]},
+{"entity":"INSERT","layer":"entities","color":{"aci":255},"kind":"insert","block":"block01","at":[175.0,25.0,0.0]},
+{"entity":"LINE","layer":"entities","color":{"aci":255},"kind":"path","points":[[195.0,115.0,0.0],[265.0,115.0,0.0]],"closed":false},
+{"entity":"LINE","layer":"entities","color":{"aci":255},"kind":"path","points":[[205.0,85.0,0.0],[265.0,85.0,0.0]],"closed":false},
+{"entity":"LINE","layer":"entities","color":{"aci":255},"kind":"path","points":[[265.0,85.0,0.0],[265.0,115.0,0.0]],"closed":false},
+{"entity":"LINE","layer":"entities","color":{"aci":255},"kind":"path","points":[[205.0,105.0,0.0],[205.0,85.0,0.0]],"closed":false},
+{"entity":"ARC","layer":"entities","color":{"aci":255},"kind":"path","pieces":[{"arc":[[195.0,105.0,0.0],[10.0,0.0,0.0],[0.0,10.0,0.0],1.5707963267948966,4.71238898038469]}],"closed":false,"ends":[[195.0,115.0,0.0],[205.0,105.0,0.0]]},
+{"entity":"MTEXT","layer":"entities","color":{"aci":255},"kind":"text","text":"block01","at":[215.0,105.0,0.0]},
+{"entity":"INSERT","layer":"entities","color":{"aci":255},"kind":"insert","block":"block02","at":[175.0,25.0,0.0]},
+{"entity":"LINE","layer":"entities","color":{"aci":255},"kind":"path","points":[[205.0,55.0,0.0],[265.0,55.0,0.0]],"closed":false},
+{"entity":"LINE","layer":"entities","color":{"aci":255},"kind":"path","points":[[265.0,55.0,0.0],[265.0,35.0,0.0]],"closed":false},
+{"entity":"LINE","layer":"entities","color":{"aci":255},"kind":"path","points":[[265.0,35.0,0.0],[205.0,35.0,0.0]],"closed":false},
+{"entity":"MTEXT","layer":"entities","color":{"aci":255},"kind":"text","text":"block02","at":[210.71712000000002,49.90368000000002,0.0]},
+{"entity":"ELLIPSE","layer":"entities","color":{"aci":255},"kind":"path","pieces":[{"arc":[[205.0,45.0,0.0],[20.0,0.0,0.0],[0.0,10.0,0.0],1.570796326794897,3.1415926535897927]}],"closed":false,"ends":[[205.0,55.0,0.0],[205.0,35.0,0.0]]}
+]}

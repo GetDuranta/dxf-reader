@@ -1,0 +1,14 @@
+{"maxDeviation":0.01,"metersPerUnit":null,"layers":[{"name":"0","color":{"aci":7},"hidden":false},{"name":"Defpoints","color":{"aci":7},"hidden":false}],"skipped":{},"shapes":[
+{"entity":"3DFACE","layer":"0","color":{"aci":7},"kind":"mesh","faces":[[[-10.0,-10.0,-10.0],[-10.0,-10.0,10.0],[-10.0,10.0,10.0]]]},
+{"entity":"3DFACE","layer":"0","color":{"aci":7},"kind":"mesh","faces":[[[-10.0,-10.0,-10.0],[-10.0,10.0,10.0],[-10.0,10.0,-10.0]]]},
+{"entity":"3DFACE","layer":"0","color":{"aci":7},"kind":"mesh","faces":[[[10.0,-10.0,-10.0],[10.0,10.0,-10.0],[10.0,10.0,10.0]]]},
+{"entity":"3DFACE","layer":"0","color":{"aci":7},"kind":"mesh","faces":[[[10.0,-10.0,-10.0],[10.0,10.0,10.0],[10.0,-10.0,10.0]]]},
+{"entity":"3DFACE","layer":"0","color":{"aci":7},"kind":"mesh","faces":[[[-10.0,-10.0,-10.0],[10.0,-10.0,-10.0],[10.0,-10.0,10.0]]]},
+{"entity":"3DFACE","layer":"0","color":{"aci":7},"kind":"mesh","faces":[[[-10.0,-10.0,-10.0],[10.0,-10.0,10.0],[-10.0,-10.0,10.0]]]},
+{"entity":"3DFACE","layer":"0","color":{"aci":7},"kind":"mesh","faces":[[[-10.0,10.0,-10.0],[-10.0,10.0,10.0],[10.0,10.0,10.0]]]},
+{"entity":"3DFACE","layer":"0","color":{"aci":7},"kind":"mesh","faces":[[[-10.0,10.0,-10.0],[10.0,10.0,10.0],[10.0,10.0,-10.0]]]},
+{"entity":"3DFACE","layer":"0","color":{"aci":7},"kind":"mesh","faces":[[[-10.0,-10.0,-10.0],[-10.0,10.0,-10.0],[10.0,10.0,-10.0]]]},
+{"entity":"3DFACE","layer":"0","color":{"aci":7},"kind":"mesh","faces":[[[-10.0,-10.0,-10.0],[10.0,10.0,-10.0],[10.0,-10.0,-10.0]]]},
+{"entity":"3DFACE","layer":"0","color":{"aci":7},"kind":"mesh","faces":[[[-10.0,-10.0,10.0],[10.0,-10.0,10.0],[10.0,10.0,10.0]]]},
+{"entity":"3DFACE","layer":"0","color":{"aci":7},"kind":"mesh","faces":[[[-10.0,-10.0,10.0],[10.0,10.0,10.0],[-10.0,10.0,10.0]]]}
+]}

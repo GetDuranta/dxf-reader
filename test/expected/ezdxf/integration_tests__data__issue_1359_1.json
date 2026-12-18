@@ -1,0 +1,5 @@
+{"maxDeviation":0.01,"metersPerUnit":0.001,"layers":[{"name":"0","color":{"aci":7},"hidden":false},{"name":"Defpoints","color":{"aci":7},"hidden":false}],"skipped":{},"shapes":[
+{"entity":"INSERT","layer":"0","color":{"aci":7},"kind":"insert","block":"1","at":[327.6054402331902,221.3568069746902,0.0]},
+{"entity":"LWPOLYLINE","layer":"0","color":{"aci":7},"kind":"path","points":[[327.6054402331902,282.230987932794,0.0],[392.88106339742814,282.230987932794,0.0],[392.88106339742814,221.3568069746902,0.0],[327.6054402331902,221.3568069746902,0.0]],"closed":true},
+{"entity":"CIRCLE","layer":"0","color":{"aci":7},"kind":"path","pieces":[{"arc":[[361.69382106180916,241.64820062739153,0.0],[81.85864151748838,0.0,0.0],[0.0,81.85864151748838,0.0],0.0,6.283185307179586]}],"closed":true}
+]}

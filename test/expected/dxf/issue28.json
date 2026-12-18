@@ -1,0 +1,3 @@
+{"maxDeviation":0.01,"metersPerUnit":0.001,"layers":[{"name":"0","color":{"aci":7},"hidden":false},{"name":"Default","color":{"rgb":0},"hidden":false},{"name":"Defpoints","color":{"rgb":0},"hidden":false}],"skipped":{},"shapes":[
+{"entity":"SPLINE","layer":"Default","color":{"rgb":0},"kind":"path","points":[[-1474.835381364233,415.9551663966194,0.0],[-1400.9318040695873,405.85561194567526,0.0],[-1327.028226774942,395.75605749473107,0.0],[-1253.1246494802965,385.65650304378687,0.0],[-1179.221072185651,375.5569485928427,0.0]],"closed":false}
+]}

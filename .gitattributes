@@ -1,0 +1,3 @@
+test/fixtures/** -text
+test/expected/** -text
+dist/** linguist-generated

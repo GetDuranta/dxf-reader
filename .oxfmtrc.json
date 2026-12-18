@@ -1,0 +1,10 @@
+{
+  "printWidth": 100,
+  "trailingComma": "all",
+  "importOrder": ["<THIRD_PARTY_MODULES>", "^[./]"],
+  "importOrderSeparation": true,
+  "importOrderSortSpecifiers": true,
+  "importOrderCaseInsensitive": true,
+  "sortPackageJson": false,
+  "ignorePatterns": ["dist", "test/fixtures", "test/expected", "NOTICE.md", "README.md"]
+}

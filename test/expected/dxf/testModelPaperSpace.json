@@ -1,0 +1,8 @@
+{"maxDeviation":0.01,"metersPerUnit":0.0254,"layers":[{"name":"0","color":{"aci":7},"hidden":false},{"name":"Defpoints","color":{"aci":7},"hidden":false}],"skipped":{},"shapes":[
+{"entity":"LINE","layer":"0","color":{"aci":7},"kind":"path","points":[[0.0,0.0,0.0],[10.0,0.0,0.0]],"closed":false},
+{"entity":"LINE","layer":"0","color":{"aci":7},"kind":"path","points":[[10.0,0.0,0.0],[10.01577475132223,9.999987557853295,0.0]],"closed":false},
+{"entity":"LINE","layer":"0","color":{"aci":7},"kind":"path","points":[[10.01577475132223,9.999987557853295,0.0],[10.01577475132223,9.999987557853295,0.0]],"closed":false},
+{"entity":"LINE","layer":"0","color":{"aci":7},"kind":"path","points":[[10.01577475132223,9.999987557853295,0.0],[10.01577475132223,9.999987557853295,0.0]],"closed":false},
+{"entity":"LINE","layer":"0","color":{"aci":7},"kind":"path","points":[[10.01577475132223,9.999987557853295,0.0],[0.0159759595562807,9.936551572827137,0.0]],"closed":false},
+{"entity":"LINE","layer":"0","color":{"aci":7},"kind":"path","points":[[0.0159759595562807,9.936551572827137,0.0],[0.0,0.0,0.0]],"closed":false}
+]}

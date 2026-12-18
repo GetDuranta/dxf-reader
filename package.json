@@ -1,0 +1,47 @@
+{
+  "name": "@duranta-public/dxf-reader",
+  "version": "0.1.0",
+  "description": "Reads DXF drawings into world-space shapes",
+  "license": "BSD-1-Clause",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "NOTICE.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/GetDuranta/dxf-reader.git"
+  },
+  "homepage": "https://github.com/GetDuranta/dxf-reader#readme",
+  "author": "Duranta",
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "check-types": "tsc --noEmit",
+    "lint": "oxlint .",
+    "format": "oxfmt .",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "oxfmt": "^0.83.0",
+    "oxlint": "^1.98.0",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  },
+  "keywords": [
+    "dxf",
+    "cad",
+    "autocad",
+    "parser",
+    "geometry"
+  ]
+}

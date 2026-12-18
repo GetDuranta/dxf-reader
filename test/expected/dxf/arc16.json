@@ -1,0 +1,3 @@
+{"maxDeviation":0.01,"metersPerUnit":0.0254,"layers":[{"name":"0","color":{"aci":7},"hidden":false},{"name":"Defpoints","color":{"aci":7},"hidden":false}],"skipped":{},"shapes":[
+{"entity":"ARC","layer":"0","color":{"aci":7},"kind":"path","pieces":[{"arc":[[17.0,-15.25,0.0],[31.41854547874551,0.0,0.0],[0.0,31.41854547874551,0.0],4.290383950482472,5.278427813775903]}],"closed":false,"ends":[[4.131265300907282,-43.912181829797376,0.0],[-14.093208076044856,-19.759701934693567,0.0]]}
+]}
