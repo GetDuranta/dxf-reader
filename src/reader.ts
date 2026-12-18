@@ -35,10 +35,10 @@ export interface DxfLayer {
   hidden: boolean;
 }
 
-interface DxfStyle {
+type DxfStyle = {
   layer: string;
   color: number;
-}
+};
 
 type DxfGeometry =
   | { kind: "point"; at: DxfPoint }
