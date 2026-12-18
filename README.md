@@ -19,6 +19,8 @@ const model = readDxf(new Uint8Array(await file.arrayBuffer()), 0.01);
 - `layers`: name, colour and whether the layer is off or frozen.
 - `shapes`: points, paths, hatch areas, meshes, text and block inserts. Each has its layer, its
   colour and the entity it came from. Blocks, dimensions and extrusion directions are resolved.
+  Text also has its height, its rotation in degrees from the x axis, and how it sits on its point
+  (`halign`, `valign`).
 - `skipped`: a count per entity type the reader cannot draw.
 
 Curves are flattened so that no point is further than `maxDeviation` from the true curve, in drawing

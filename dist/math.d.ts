@@ -24,6 +24,7 @@ export declare function subtract(a: Vec3, b: Vec3): Vec3;
 export declare function scale(a: Vec3, factor: number): Vec3;
 export declare function cross(a: Vec3, b: Vec3): Vec3;
 export declare function magnitude(a: Vec3): number;
+export declare function normalize(a: Vec3): Vec3;
 export declare function close(a: number, b: number, absolute?: number): boolean;
 export declare function near(a: Vec3, b: Vec3): boolean;
 export declare function direction(frame: Frame, [x, y, z]: Vec3): Vec3;

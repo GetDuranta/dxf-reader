@@ -132,6 +132,7 @@ class Oracle:
             return
         handler = HANDLERS.get(kind)
         parts = handler and self.transformed(entity, matrices)
+        self.scaled_evenly = all(evenly_scaled(matrix) for matrix in matrices)
         if parts is None:
             self.skip(kind)
         else:
@@ -319,17 +320,51 @@ class Oracle:
         self.emit(kind, properties, kind="area", loops=count, pieces=pieces)
 
     def text(self, kind, entity, parts, properties):
-        _, anchor, _ = parts[0].get_placement()
-        at = xyz(parts[0].ocs().to_wcs(anchor))
+        align, anchor, _ = parts[0].get_placement()
+        ocs = parts[0].ocs()
+        along = ocs.to_wcs(Vec3.from_deg_angle(parts[0].dxf.rotation))
+        layout = text_layout(along, parts[0].dxf.height, self.scaled_evenly)
+        horizontal, vertical = TEXT_ALIGNMENT.get(align.name, ("left", "baseline"))
+        if "_" in align.name:
+            vertical, horizontal = (part.lower() for part in align.name.split("_"))
         text = decode_dxf_unicode(plain_text(parts[0].dxf.text))
-        self.emit(kind, properties, kind="text", text=text, at=at)
+        at = xyz(ocs.to_wcs(anchor))
+        self.emit(kind, properties, kind="text", text=text, at=at, **layout, halign=horizontal, valign=vertical)
 
     def multiline_text(self, kind, entity, parts, properties):
-        text = decode_dxf_unicode(parts[0].plain_text())
-        self.emit(kind, properties, kind="text", text=text, at=xyz(parts[0].dxf.insert))
+        mtext = parts[0]
+        along = mtext.get_text_direction()
+        attachment = mtext.dxf.get("attachment_point", 1) - 1
+        layout = text_layout(along, mtext.dxf.char_height, self.scaled_evenly)
+        text = decode_dxf_unicode(mtext.plain_text())
+        self.emit(
+            kind,
+            properties,
+            kind="text",
+            text=text,
+            at=xyz(mtext.dxf.insert),
+            **layout,
+            halign=("left", "center", "right")[attachment % 3],
+            valign=("top", "middle", "bottom")[attachment // 3],
+        )
 
     def leader(self, kind, entity, parts, properties):
         self.exact_path(kind, properties, list(parts[0].vertices), False)
+
+
+TEXT_ALIGNMENT = {"CENTER": ("center", "baseline"), "RIGHT": ("right", "baseline"), "MIDDLE": ("center", "middle")}
+
+
+def evenly_scaled(matrix):
+    lengths = [axis.magnitude for axis in (matrix.ux, matrix.uy, matrix.uz)]
+    return all(math.isclose(length, lengths[0]) for length in lengths)
+
+
+def text_layout(along, height, scaled_evenly):
+    return {
+        "height": height if scaled_evenly else None,
+        "rotation": math.degrees(math.atan2(along.y, along.x)),
+    }
 
 
 HANDLERS = {

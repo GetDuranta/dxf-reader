@@ -1,4 +1,4 @@
 {"maxDeviation":0.01,"metersPerUnit":0.001,"layers":[{"name":"0","color":{"aci":7},"hidden":false},{"name":"Defpoints","color":{"aci":7},"hidden":false}],"skipped":{},"shapes":[
-{"entity":"MTEXT","layer":"0","color":{"aci":7},"kind":"text","text":"ISO TEXT","at":[0.0,20.0,0.0]},
-{"entity":"MTEXT","layer":"0","color":{"aci":7},"kind":"text","text":"UNICODE TEXT","at":[0.0,100.0,0.0]}
+{"entity":"MTEXT","layer":"0","color":{"aci":7},"kind":"text","text":"ISO TEXT","at":[0.0,20.0,0.0],"height":20.0,"rotation":0.0,"halign":"left","valign":"top"},
+{"entity":"MTEXT","layer":"0","color":{"aci":7},"kind":"text","text":"UNICODE TEXT","at":[0.0,100.0,0.0],"height":30.0,"rotation":0.0,"halign":"left","valign":"bottom"}
 ]}

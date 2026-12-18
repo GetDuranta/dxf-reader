@@ -1,6 +1,6 @@
 {"maxDeviation":0.01,"metersPerUnit":null,"layers":[{"name":"0","color":{"aci":7},"hidden":false},{"name":"ΛΑΓΕΡÄÜÖ","color":{"aci":7},"hidden":false},{"name":"Defpoints","color":{"aci":7},"hidden":false}],"skipped":{},"shapes":[
 {"entity":"INSERT","layer":"ΛΑΓΕΡÄÜÖ","color":{"aci":7},"kind":"insert","block":"*U1","at":[0.0,0.0,0.0]},
-{"entity":"TEXT","layer":"ΛΑΓΕΡÄÜÖ","color":{"aci":7},"kind":"text","text":"ABCÄÜÖαβγ","at":[9.969666479615283,11.74480762293246,0.0]},
+{"entity":"TEXT","layer":"ΛΑΓΕΡÄÜÖ","color":{"aci":7},"kind":"text","text":"ABCÄÜÖαβγ","at":[9.969666479615283,11.74480762293246,0.0],"height":0.21666,"rotation":0.0,"halign":"left","valign":"baseline"},
 {"entity":"LINE","layer":"ΛΑΓΕΡÄÜÖ","color":{"aci":7},"kind":"path","points":[[10.51059003162321,14.9994153561635,0.0],[17.11942286894863,19.6164955962701,0.0]],"closed":false},
 {"entity":"LINE","layer":"ΛΑΓΕΡÄÜÖ","color":{"aci":7},"kind":"path","points":[[17.11942286894863,19.6164955962701,0.0],[17.42860800332437,12.75848940242496,0.0]],"closed":false}
 ]}

@@ -13,6 +13,7 @@ import {
   type Frame,
   magnitude,
   near,
+  normalize,
   objectFrame,
   openUniformKnots,
   place,
@@ -35,6 +36,10 @@ export interface DxfLayer {
   hidden: boolean;
 }
 
+export type DxfTextAlign = "left" | "center" | "right";
+
+export type DxfTextBaseline = "baseline" | "bottom" | "middle" | "top";
+
 type DxfStyle = {
   layer: string;
   color: number;
@@ -43,7 +48,15 @@ type DxfStyle = {
 type DxfGeometry =
   | { kind: "point"; at: DxfPoint }
   | { kind: "insert"; block: string; at: DxfPoint }
-  | { kind: "text"; text: string; at: DxfPoint }
+  | {
+      kind: "text";
+      text: string;
+      at: DxfPoint;
+      height: number;
+      rotation: number;
+      halign: DxfTextAlign;
+      valign: DxfTextBaseline;
+    }
   | { kind: "path"; points: DxfPoint[]; closed: boolean }
   | { kind: "area"; loops: DxfPoint[][] }
   | { kind: "mesh"; vertices: DxfPoint[]; faces: number[][] };
@@ -105,7 +118,12 @@ const HATCH_POLYLINE_PATH = 2;
 const ATTRIBUTE_INVISIBLE = 1;
 const ATTRIBUTE_CONSTANT = 2;
 const TEXT_ALIGNED = 3;
+const TEXT_MIDDLE = 4;
 const TEXT_FIT = 5;
+const TEXT_HALIGN: readonly DxfTextAlign[] = ["left", "center", "right"];
+const TEXT_VALIGN: readonly DxfTextBaseline[] = ["baseline", "bottom", "middle", "top"];
+const MTEXT_EMBEDDED_OBJECT = "Embedded Object";
+const MTEXT_VALIGN: readonly DxfTextBaseline[] = ["top", "middle", "bottom"];
 const INSUNITS_METERS = [
   0.0254,
   0.3048,
@@ -463,20 +481,68 @@ function faceGeometry(frame: Frame, corners: Vec3[]): DxfGeometry {
   };
 }
 
-function textAnchor(entity: Entity, verticalCode: number): Vec3 {
+function textLayout(baseline: Vec3, rise: Vec3) {
+  return {
+    height: magnitude(cross(rise, normalize(baseline))),
+    rotation: Math.atan2(baseline[1], baseline[0]) / RAD,
+  };
+}
+
+function textAlignment(entity: Entity, verticalCode: number) {
   const horizontal = tagNumber(entity, 72);
-  const left = horizontal === 0 && tagNumber(entity, verticalCode) === 0;
-  const stretched = horizontal === TEXT_ALIGNED || horizontal === TEXT_FIT;
-  return left || stretched || tagValue(entity, 11) === undefined
-    ? point(entity, 10)
-    : point(entity, 11);
+  const vertical = tagNumber(entity, verticalCode);
+  if (horizontal === TEXT_ALIGNED || horizontal === TEXT_FIT) {
+    return { anchor: point(entity, 10), halign: TEXT_HALIGN[0], valign: TEXT_VALIGN[0] };
+  }
+  const left = horizontal === 0 && vertical === 0;
+  const anchor = left || tagValue(entity, 11) === undefined ? point(entity, 10) : point(entity, 11);
+  if (horizontal === TEXT_MIDDLE) return { anchor, halign: TEXT_HALIGN[1], valign: TEXT_VALIGN[2] };
+  return {
+    anchor,
+    halign: TEXT_HALIGN[horizontal] ?? TEXT_HALIGN[0],
+    valign: TEXT_VALIGN[vertical] ?? TEXT_VALIGN[0],
+  };
 }
 
 function textGeometry(entity: Entity, frame: Frame, verticalCode: number): DxfGeometry {
+  const { anchor, halign, valign } = textAlignment(entity, verticalCode);
+  const angle = tagNumber(entity, 50) * RAD;
+  const height = tagNumber(entity, 40);
+  const space = objectSpace(frame, entity);
   return {
     kind: "text",
     text: plainText(tagText(entity, 1)),
-    at: place(objectSpace(frame, entity), textAnchor(entity, verticalCode)),
+    at: place(space, anchor),
+    ...textLayout(
+      direction(space, [Math.cos(angle), Math.sin(angle), 0]),
+      direction(space, [-Math.sin(angle) * height, Math.cos(angle) * height, 0]),
+    ),
+    halign,
+    valign,
+  };
+}
+
+function multilineTextGeometry(record: Entity, frame: Frame): DxfGeometry {
+  const end = record.values.indexOf(MTEXT_EMBEDDED_OBJECT);
+  const entity = end < 0 ? record : { ...record, codes: record.codes.slice(0, end) };
+  const chunks = entity.values.filter((_, i) => entity.codes[i] === 3);
+  const extrusion = point(entity, 210);
+  const normal = magnitude(extrusion) > 0 ? normalize(extrusion) : WORLD.z;
+  const angle = tagNumber(entity, 50) * RAD;
+  const turned = direction(objectFrame(normal), [Math.cos(angle), Math.sin(angle), 0]);
+  const rotated = tagValue(entity, 50) === undefined ? WORLD.x : turned;
+  const along = tagValue(entity, 11) === undefined ? rotated : point(entity, 11);
+  const attachment = tagNumber(entity, 71, 1) - 1;
+  return {
+    kind: "text",
+    text: plainMultilineText([...chunks, tagText(entity, 1)].join("")),
+    at: place(frame, point(entity, 10)),
+    ...textLayout(
+      direction(frame, along),
+      direction(frame, scale(normalize(cross(normal, along)), tagNumber(entity, 40))),
+    ),
+    halign: TEXT_HALIGN[attachment % TEXT_HALIGN.length] ?? TEXT_HALIGN[0],
+    valign: MTEXT_VALIGN[Math.floor(attachment / TEXT_HALIGN.length)] ?? MTEXT_VALIGN[0],
   };
 }
 
@@ -552,14 +618,7 @@ const GEOMETRY: Readonly<Partial<Record<string, Geometry>>> = {
   }),
   TEXT: (_, entity, frame) => textGeometry(entity, frame, 73),
   ATTRIB: (_, entity, frame) => textGeometry(entity, frame, 74),
-  MTEXT: (_, entity, frame) => {
-    const chunks = entity.values.filter((__, i) => entity.codes[i] === 3);
-    return {
-      kind: "text",
-      text: plainMultilineText([...chunks, tagText(entity, 1)].join("")),
-      at: place(frame, point(entity, 10)),
-    };
-  },
+  MTEXT: (_, entity, frame) => multilineTextGeometry(entity, frame),
 };
 const GEOMETRY_ALIASES: Readonly<Partial<Record<string, string>>> = {
   TRACE: "SOLID",

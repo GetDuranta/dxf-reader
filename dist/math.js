@@ -23,7 +23,7 @@ export function cross(a, b) {
 export function magnitude(a) {
     return Math.hypot(a[0], a[1], a[2]);
 }
-function normalize(a) {
+export function normalize(a) {
     return scale(a, 1 / magnitude(a));
 }
 export function close(a, b, absolute = 0) {
