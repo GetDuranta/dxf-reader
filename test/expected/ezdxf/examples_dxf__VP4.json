@@ -1,8 +1,8 @@
 {"maxDeviation":0.01,"metersPerUnit":1.0,"layers":[{"name":"0","color":{"aci":7},"hidden":false},{"name":"Defpoints","color":{"aci":7},"hidden":false}],"skipped":{},"shapes":[
-{"entity":"TEXT","layer":"0","color":{"aci":7},"kind":"text","text":"T0","at":[192.0,280.0,0.0]},
-{"entity":"TEXT","layer":"0","color":{"aci":7},"kind":"text","text":"T2","at":[346.912300501327,280.0,0.0]},
-{"entity":"TEXT","layer":"0","color":{"aci":7},"kind":"text","text":"T1","at":[192.0,164.089650778324,0.0]},
-{"entity":"TEXT","layer":"0","color":{"aci":7},"kind":"text","text":"T3","at":[346.912300501327,164.089650778324,0.0]},
+{"entity":"TEXT","layer":"0","color":{"aci":7},"kind":"text","text":"T0","at":[192.0,280.0,0.0],"height":25.0,"rotation":0.0,"halign":"left","valign":"baseline"},
+{"entity":"TEXT","layer":"0","color":{"aci":7},"kind":"text","text":"T2","at":[346.912300501327,280.0,0.0],"height":25.0,"rotation":0.0,"halign":"left","valign":"baseline"},
+{"entity":"TEXT","layer":"0","color":{"aci":7},"kind":"text","text":"T1","at":[192.0,164.089650778324,0.0],"height":25.0,"rotation":0.0,"halign":"left","valign":"baseline"},
+{"entity":"TEXT","layer":"0","color":{"aci":7},"kind":"text","text":"T3","at":[346.912300501327,164.089650778324,0.0],"height":25.0,"rotation":0.0,"halign":"left","valign":"baseline"},
 {"entity":"LWPOLYLINE","layer":"0","color":{"aci":4},"kind":"path","points":[[191.4,198.0,0.0],[230.183035457944,198.0,0.0]],"closed":false},
 {"entity":"LWPOLYLINE","layer":"0","color":{"aci":4},"kind":"path","pieces":[{"line":[[294.0,374.0,0.0],[374.874916877885,374.0,0.0]]},{"arc":[[374.874916877885,403.9488362789745,0.0],[29.94883627897451,0.0,0.0],[0.0,29.94883627897451,0.0],-1.5707963267948966,3.141592653589793]},{"line":[[374.874916877885,433.897672557949,0.0],[292.564232439676,433.897672557949,0.0]]}],"closed":false,"ends":[[294.0,374.0,0.0],[292.564232439676,433.897672557949,0.0]]}
 ]}

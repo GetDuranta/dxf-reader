@@ -1,12 +1,12 @@
 {"maxDeviation":0.01,"metersPerUnit":0.0254,"layers":[{"name":"0","color":{"aci":7},"hidden":false},{"name":"Layer1","color":{"aci":7},"hidden":false},{"name":"Layer2","color":{"aci":7},"hidden":false},{"name":"text-layer","color":{"aci":7},"hidden":false},{"name":"Defpoints","color":{"aci":7},"hidden":false}],"skipped":{},"shapes":[
 {"entity":"INSERT","layer":"0","color":{"aci":7},"kind":"insert","block":"text-block","at":[5.095654194061964,12.66949425071551,0.0]},
-{"entity":"TEXT","layer":"0","color":{"aci":7},"kind":"text","text":"L0","at":[5.365076533293404,20.92271293838474,0.0]},
-{"entity":"TEXT","layer":"Layer1","color":{"aci":7},"kind":"text","text":"L1","at":[5.848672444133555,13.121059701772134,0.0]},
+{"entity":"TEXT","layer":"0","color":{"aci":7},"kind":"text","text":"L0","at":[5.365076533293404,20.92271293838474,0.0],"height":5.0,"rotation":0.0,"halign":"left","valign":"baseline"},
+{"entity":"TEXT","layer":"Layer1","color":{"aci":7},"kind":"text","text":"L1","at":[5.848672444133555,13.121059701772134,0.0],"height":5.0,"rotation":0.0,"halign":"left","valign":"baseline"},
 {"entity":"INSERT","layer":"Layer2","color":{"aci":7},"kind":"insert","block":"text-block","at":[38.75557269824054,12.66949425071551,0.0]},
-{"entity":"TEXT","layer":"Layer2","color":{"aci":7},"kind":"text","text":"L0","at":[39.02499503747198,20.92271293838474,0.0]},
-{"entity":"TEXT","layer":"Layer1","color":{"aci":7},"kind":"text","text":"L1","at":[39.50859094831213,13.121059701772134,0.0]},
-{"entity":"MTEXT","layer":"text-layer","color":{"aci":7},"kind":"text","text":"inserted L2","at":[36.8730269420049,30.05476364325281,0.0]},
-{"entity":"MTEXT","layer":"text-layer","color":{"aci":7},"kind":"text","text":"inserted L0","at":[3.213108306769668,29.90424186566246,0.0]},
-{"entity":"MTEXT","layer":"text-layer","color":{"aci":7},"kind":"text","text":"visible when:\nL2\n\nL1","at":[53.63411742915008,27.12297543871737,0.0]},
-{"entity":"MTEXT","layer":"text-layer","color":{"aci":7},"kind":"text","text":"visible when:\nL0\n\nL1","at":[16.79289901917886,26.32046213871277,0.0]}
+{"entity":"TEXT","layer":"Layer2","color":{"aci":7},"kind":"text","text":"L0","at":[39.02499503747198,20.92271293838474,0.0],"height":5.0,"rotation":0.0,"halign":"left","valign":"baseline"},
+{"entity":"TEXT","layer":"Layer1","color":{"aci":7},"kind":"text","text":"L1","at":[39.50859094831213,13.121059701772134,0.0],"height":5.0,"rotation":0.0,"halign":"left","valign":"baseline"},
+{"entity":"MTEXT","layer":"text-layer","color":{"aci":7},"kind":"text","text":"inserted L2","at":[36.8730269420049,30.05476364325281,0.0],"height":2.0,"rotation":0.0,"halign":"left","valign":"top"},
+{"entity":"MTEXT","layer":"text-layer","color":{"aci":7},"kind":"text","text":"inserted L0","at":[3.213108306769668,29.90424186566246,0.0],"height":2.0,"rotation":0.0,"halign":"left","valign":"top"},
+{"entity":"MTEXT","layer":"text-layer","color":{"aci":7},"kind":"text","text":"visible when:\nL2\n\nL1","at":[53.63411742915008,27.12297543871737,0.0],"height":2.0,"rotation":0.0,"halign":"left","valign":"top"},
+{"entity":"MTEXT","layer":"text-layer","color":{"aci":7},"kind":"text","text":"visible when:\nL0\n\nL1","at":[16.79289901917886,26.32046213871277,0.0],"height":2.0,"rotation":0.0,"halign":"left","valign":"top"}
 ]}

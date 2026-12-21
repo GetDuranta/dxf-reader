@@ -4,6 +4,8 @@ export interface DxfLayer {
     color: number;
     hidden: boolean;
 }
+export type DxfTextAlign = "left" | "center" | "right";
+export type DxfTextBaseline = "baseline" | "bottom" | "middle" | "top";
 type DxfStyle = {
     layer: string;
     color: number;
@@ -19,6 +21,10 @@ type DxfGeometry = {
     kind: "text";
     text: string;
     at: DxfPoint;
+    height: number;
+    rotation: number;
+    halign: DxfTextAlign;
+    valign: DxfTextBaseline;
 } | {
     kind: "path";
     points: DxfPoint[];

@@ -287,6 +287,32 @@ describe("readDxf", () => {
     ]);
   });
 
+  it("gives text its height, angle and alignment in the drawing's frame", () => {
+    const label: Tags = ["0", "TEXT", "10", 0, "20", 0, "11", 1, "21", 0, "40", 2, "50", 30];
+    const { shapes } = read(
+      ["0", "SECTION", "2", "BLOCKS", "0", "BLOCK", "2", "TAG", "10", 0, "20", 0],
+      [...label, "72", 1, "73", 2, "1", "inserted"],
+      ["0", "ENDBLK", "0", "ENDSEC"],
+      ENTITIES,
+      [...label, "72", 1, "73", 2, "1", "centred"],
+      ["0", "INSERT", "2", "TAG", "10", 10, "20", 0, "41", 3, "42", 3, "50", 90],
+      [...label, "72", 4, "1", "middle"],
+      [...label, "72", 5, "1", "fit"],
+      ["0", "MTEXT", "10", 2, "20", 3, "40", 2, "50", 45, "71", 9, "1", "note"],
+      ["0", "MTEXT", "10", 2, "20", 3, "11", 0, "21", 4, "40", 2, "71", 4, "1", "up"],
+      END,
+    );
+    const near = (value: number) => expect.closeTo(value, 9);
+    expect(shapes.filter((shape) => shape.kind === "text")).toMatchObject([
+      { text: "centred", at: [1, 0, 0], height: 2, rotation: near(30), halign: "center" },
+      { text: "inserted", at: [near(10), near(3), 0], height: near(6), rotation: near(120) },
+      { text: "middle", at: [1, 0, 0], height: 2, halign: "center", valign: "middle" },
+      { text: "fit", at: [0, 0, 0], height: 2, halign: "left", valign: "baseline" },
+      { text: "note", at: [2, 3, 0], height: 2, rotation: near(45), valign: "bottom" },
+      { text: "up", height: 2, rotation: 90, halign: "left", valign: "middle" },
+    ]);
+  });
+
   it("decodes text the way ezdxf does", () => {
     const single = (text: string): Tags => ["0", "TEXT", "10", 0, "20", 0, "40", 1, "1", text];
     const multi = (text: string): Tags => ["0", "MTEXT", "10", 0, "20", 0, "40", 1, "1", text];

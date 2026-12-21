@@ -55,7 +55,7 @@ export function magnitude(a: Vec3): number {
   return Math.hypot(a[0], a[1], a[2]);
 }
 
-function normalize(a: Vec3): Vec3 {
+export function normalize(a: Vec3): Vec3 {
   return scale(a, 1 / magnitude(a));
 }
 

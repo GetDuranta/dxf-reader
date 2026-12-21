@@ -21,6 +21,10 @@ interface ExpectedShape {
   color: ExpectedColor;
   at?: Point;
   text?: string;
+  height?: number | null;
+  rotation?: number;
+  halign?: string;
+  valign?: string;
   block?: string;
   points?: Point[];
   closed?: boolean;
@@ -107,6 +111,23 @@ function curveProblem(lines: Point[][], pieces: Piece[], maxDeviation: number): 
   return undefined;
 }
 
+function sameNumber(a: number, b: number): boolean {
+  return Math.abs(a - b) <= RELATIVE_NOISE * Math.max(1, Math.abs(a), Math.abs(b));
+}
+
+function textProblem(
+  actual: Extract<DxfShape, { kind: "text" }>,
+  expected: ExpectedShape,
+): string | undefined {
+  if (actual.text !== expected.text) return `text: ${actual.text}`;
+  const height = expected.height === null || sameNumber(actual.height, expected.height ?? NaN);
+  if (!height) return `height: ${actual.height}`;
+  const turn = ((((actual.rotation - (expected.rotation ?? NaN)) % 360) + 540) % 360) - 180;
+  if (!sameNumber(turn, 0)) return `rotation: ${actual.rotation}`;
+  const align = [actual.halign, actual.valign].join();
+  return align === [expected.halign, expected.valign].join() ? undefined : `align: ${align}`;
+}
+
 function ring(loop: Point[]): Point[] {
   return [...loop, loop[0]];
 }
@@ -154,7 +175,7 @@ function shapeProblem(
     return curveProblem(actual.loops.map(ring), expected.pieces ?? [], maxDeviation);
   }
   if (!samePoints([actual.at], [expected.at ?? []])) return `at: ${actual.at.join()}`;
-  if (actual.kind === "text" && actual.text !== expected.text) return `text: ${actual.text}`;
+  if (actual.kind === "text") return textProblem(actual, expected);
   if (actual.kind === "insert" && actual.block !== expected.block) return `block: ${actual.block}`;
   return undefined;
 }

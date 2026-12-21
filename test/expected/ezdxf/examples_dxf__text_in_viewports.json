@@ -1,10 +1,10 @@
 {"maxDeviation":0.01,"metersPerUnit":1.0,"layers":[{"name":"0","color":{"aci":7},"hidden":false},{"name":"Defpoints","color":{"aci":7},"hidden":false}],"skipped":{},"shapes":[
-{"entity":"TEXT","layer":"0","color":{"aci":7},"kind":"text","text":"Comic Sans MS","at":[170.863408325146,236.503266997782,0.0]},
-{"entity":"TEXT","layer":"0","color":{"aci":7},"kind":"text","text":"ABCDEFGHIJKLMNOPQRSTUVWXYZ","at":[170.863408325146,232.336600331115,0.0]},
-{"entity":"TEXT","layer":"0","color":{"aci":7},"kind":"text","text":"abcdefghijklmnopqrstuvwxyz","at":[170.863408325146,227.727069287573,0.0]},
-{"entity":"TEXT","layer":"0","color":{"aci":7},"kind":"text","text":"01234567890 @!\"§$%&/()=?+*#'-_.:,;<>","at":[170.863408325146,223.187379623479,0.0]},
-{"entity":"TEXT","layer":"0","color":{"aci":7},"kind":"text","text":"Arial","at":[251.262547135752,236.503266997782,0.0]},
-{"entity":"TEXT","layer":"0","color":{"aci":7},"kind":"text","text":"ABCDEFGHIJKLMNOPQRSTUVWXYZ","at":[251.262547135752,232.336600331115,0.0]},
-{"entity":"TEXT","layer":"0","color":{"aci":7},"kind":"text","text":"abcdefghijklmnopqrstuvwxyz","at":[251.262547135752,227.727069287573,0.0]},
-{"entity":"TEXT","layer":"0","color":{"aci":7},"kind":"text","text":"01234567890 @!\"§$%&/()=?+*#'-_.:,;<>","at":[251.262547135752,223.187379623479,0.0]}
+{"entity":"TEXT","layer":"0","color":{"aci":7},"kind":"text","text":"Comic Sans MS","at":[170.863408325146,236.503266997782,0.0],"height":2.5,"rotation":0.0,"halign":"left","valign":"baseline"},
+{"entity":"TEXT","layer":"0","color":{"aci":7},"kind":"text","text":"ABCDEFGHIJKLMNOPQRSTUVWXYZ","at":[170.863408325146,232.336600331115,0.0],"height":2.5,"rotation":0.0,"halign":"left","valign":"baseline"},
+{"entity":"TEXT","layer":"0","color":{"aci":7},"kind":"text","text":"abcdefghijklmnopqrstuvwxyz","at":[170.863408325146,227.727069287573,0.0],"height":2.5,"rotation":0.0,"halign":"left","valign":"baseline"},
+{"entity":"TEXT","layer":"0","color":{"aci":7},"kind":"text","text":"01234567890 @!\"§$%&/()=?+*#'-_.:,;<>","at":[170.863408325146,223.187379623479,0.0],"height":2.5,"rotation":0.0,"halign":"left","valign":"baseline"},
+{"entity":"TEXT","layer":"0","color":{"aci":7},"kind":"text","text":"Arial","at":[251.262547135752,236.503266997782,0.0],"height":2.5,"rotation":0.0,"halign":"left","valign":"baseline"},
+{"entity":"TEXT","layer":"0","color":{"aci":7},"kind":"text","text":"ABCDEFGHIJKLMNOPQRSTUVWXYZ","at":[251.262547135752,232.336600331115,0.0],"height":2.5,"rotation":0.0,"halign":"left","valign":"baseline"},
+{"entity":"TEXT","layer":"0","color":{"aci":7},"kind":"text","text":"abcdefghijklmnopqrstuvwxyz","at":[251.262547135752,227.727069287573,0.0],"height":2.5,"rotation":0.0,"halign":"left","valign":"baseline"},
+{"entity":"TEXT","layer":"0","color":{"aci":7},"kind":"text","text":"01234567890 @!\"§$%&/()=?+*#'-_.:,;<>","at":[251.262547135752,223.187379623479,0.0],"height":2.5,"rotation":0.0,"halign":"left","valign":"baseline"}
 ]}

@@ -69,7 +69,7 @@
 {"entity":"LINE","layer":"0","color":{"aci":7},"kind":"path","points":[[9518.436935155873,6755.017880135767,0.0],[9518.436935155873,6765.017880135767,0.0]],"closed":false},
 {"entity":"LINE","layer":"0","color":{"aci":7},"kind":"path","points":[[9518.436935155873,6765.017880135767,0.0],[9530.436935155873,6765.017880135767,0.0]],"closed":false},
 {"entity":"LINE","layer":"0","color":{"aci":7},"kind":"path","points":[[9530.436935155873,6765.017880135767,0.0],[9530.436935155873,6665.017880135767,0.0]],"closed":false},
-{"entity":"MTEXT","layer":"0","color":{"aci":7},"kind":"text","text":"Block with Wipeout","at":[9544.211434854704,7248.307088826699,0.0]},
+{"entity":"MTEXT","layer":"0","color":{"aci":7},"kind":"text","text":"Block with Wipeout","at":[9544.211434854704,7248.307088826699,0.0],"height":100.0,"rotation":0.0,"halign":"left","valign":"top"},
 {"entity":"INSERT","layer":"0","color":{"aci":7},"kind":"insert","block":"wipeout_door","at":[12610.20279210891,6777.485337760975,0.0]},
 {"entity":"LINE","layer":"0","color":{"aci":7},"kind":"path","points":[[12610.20279210891,6777.485337760975,0.0],[12610.20279210891,6647.485337760975,0.0]],"closed":false},
 {"entity":"LINE","layer":"0","color":{"aci":7},"kind":"path","points":[[11565.202550591683,6647.485337757152,0.0],[11565.202550591683,6777.485337757153,0.0]],"closed":false},
@@ -139,7 +139,7 @@
 {"entity":"LINE","layer":"0","color":{"aci":7},"kind":"path","points":[[11609.202550591683,6752.485337753328,0.0],[11609.202550591683,6762.485337753328,0.0]],"closed":false},
 {"entity":"LINE","layer":"0","color":{"aci":7},"kind":"path","points":[[11609.202550591683,6762.485337753328,0.0],[11621.202550591683,6762.485337753328,0.0]],"closed":false},
 {"entity":"LINE","layer":"0","color":{"aci":7},"kind":"path","points":[[11621.202550591683,6762.485337753328,0.0],[11621.202550591683,6662.485337753328,0.0]],"closed":false},
-{"entity":"MTEXT","layer":"0","color":{"aci":7},"kind":"text","text":"Block with Wipeout\nThe block is below the walls to show the wipeout behaviour ","at":[11293.65581056045,7338.429994995594,0.0]},
+{"entity":"MTEXT","layer":"0","color":{"aci":7},"kind":"text","text":"Block with Wipeout\nThe block is below the walls to show the wipeout behaviour ","at":[11293.65581056045,7338.429994995594,0.0],"height":100.0,"rotation":0.0,"halign":"left","valign":"top"},
 {"entity":"LINE","layer":"0","color":{"aci":7},"kind":"path","points":[[11581.14404742217,4644.807434546842,0.0],[12626.14428893939,4644.807434546842,0.0]],"closed":false},
 {"entity":"LINE","layer":"0","color":{"aci":7},"kind":"path","points":[[12626.14428893939,4644.807434546842,0.0],[12626.14428893939,4774.807434554488,0.0]],"closed":false},
 {"entity":"LINE","layer":"0","color":{"aci":7},"kind":"path","points":[[12626.14428893939,4774.807434554488,0.0],[11581.14404742217,4774.807434554488,0.0]],"closed":false},
@@ -280,7 +280,7 @@
 {"entity":"LINE","layer":"0","color":{"aci":7},"kind":"path","points":[[9811.873767412202,4751.998333636551,0.0],[9811.873767412202,4761.998333636551,0.0]],"closed":false},
 {"entity":"LINE","layer":"0","color":{"aci":7},"kind":"path","points":[[9811.873767412202,4761.998333636551,0.0],[9823.873767412202,4761.998333636551,0.0]],"closed":false},
 {"entity":"LINE","layer":"0","color":{"aci":7},"kind":"path","points":[[9823.873767412202,4761.998333636551,0.0],[9823.873767412202,4661.998333636551,0.0]],"closed":false},
-{"entity":"MTEXT","layer":"0","color":{"aci":7},"kind":"text","text":"Exploded the block\nThe Wipeout is still an entity ","at":[9597.45338962041,5446.03486225337,0.0]},
-{"entity":"MTEXT","layer":"0","color":{"aci":7},"kind":"text","text":"Wipeout exploded ","at":[11538.16768613367,5241.412295297071,0.0]},
+{"entity":"MTEXT","layer":"0","color":{"aci":7},"kind":"text","text":"Exploded the block\nThe Wipeout is still an entity ","at":[9597.45338962041,5446.03486225337,0.0],"height":100.0,"rotation":0.0,"halign":"left","valign":"top"},
+{"entity":"MTEXT","layer":"0","color":{"aci":7},"kind":"text","text":"Wipeout exploded ","at":[11538.16768613367,5241.412295297071,0.0],"height":100.0,"rotation":0.0,"halign":"left","valign":"top"},
 {"entity":"LWPOLYLINE","layer":"A.Wall_Internal","color":{"aci":3},"kind":"path","points":[[9449.505122063372,4665.576293949914,0.0],[9449.505122063372,4765.576293949915,0.0],[13032.5189727314,4765.576293949915,0.0],[13032.5189727314,4665.576293949914,0.0]],"closed":true}
 ]}
